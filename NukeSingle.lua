@@ -1,4 +1,4 @@
--- NukeBurst.lua (Ess v0.3.0 Optimized)
+-- NukeSingle.lua (Ess v0.3.0 Optimized)
 Loader.Printf("[NUKE] Script executed")
 
 if not _G.Ess then
